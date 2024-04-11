@@ -1,0 +1,1 @@
+[Google Cloud Natural Language Documentation](https://cloud.google.com/natural-language/docs?hl=es-419)
