@@ -1,0 +1,2 @@
+Analizar los costos asociados con la arquitectura, incluyendo el uso de recursos de Google Cloud Platform y cualquier servicio adicional utilizado.
+Identificar áreas de optimización de costos y sugerir medidas para reducir elgasto en la infraestructura.
