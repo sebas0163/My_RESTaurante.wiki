@@ -1,0 +1,2 @@
+ Describir las pruebas realizadas durante el desarrollo y la validación de la arquitectura, incluyendo pruebas unitarias, de integración y de carga.
+ Presentar los resultados de las pruebas y discutir cualquier problema identificado y cómo se resolvieron.
