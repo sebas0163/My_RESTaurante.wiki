@@ -1,0 +1,1 @@
+Discutir las consideraciones de seguridad y escalabilidad en la arquitectura,incluyendo cómo se abordan en cada servicio y en la infraestructura en general.
