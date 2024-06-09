@@ -1,1 +1,0 @@
-Explicar cómo se gestionan los errores y las excepciones en la arquitectura, incluyendo estrategias de manejo de errores y registros de eventos.
